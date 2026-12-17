@@ -1,49 +1,69 @@
-<!-- ============ HEADER ============ --> <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Hey%2C%20I'm%20Sharwin%20👋&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20Student%20%7C%20Python%20Developer%20%7C%20Game%20%26%20Web%20Builder&descSize=18&descAlignY=60" width="100%" /> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Building+games+with+Python+%F0%9F%8E%AE;Crafting+clean+web+interfaces+%F0%9F%8C%90;Turning+ideas+into+working+projects+%F0%9F%9A%80;Always+learning%2C+always+shipping+%E2%9A%A1" alt="Typing SVG" /> </a> <br/>
+<div align="center">
 
-Show Image Show Image
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Sharwin%20Rajan&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Computing%20Student%20%7C%20Data%20Visualisation%20%7C%20Python%20%26%20Web&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Sharwin Rajan, computing student" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Turning+data+into+pictures+people+get+%F0%9F%93%8A;Building+with+Python+and+JavaScript+%F0%9F%9A%80;Exploring+dashboards+and+visual+storytelling+%F0%9F%93%88" alt="Typing intro" />
 
 </div>
-👨‍💻 About Me
-python
+
+## 👨‍💻 About Me
+
+I'm a computing student in Malaysia 🇲🇾 who likes making information easy to **see**. I build interactive apps and games, and I'm now growing my skills in **data visualisation**.
+
+~~~python
 class Sharwin:
-    def __init__(self):
-        self.role = "University Student (Computing)"
-        self.location = "Malaysia 🇲🇾"
-        self.languages = ["Python", "JavaScript", "HTML/CSS"]
-        self.currently_learning = ["Game Development", "OOP Design", "Web Apps"]
-        self.fun_fact = "I debug with coffee and stubbornness ☕"
+    role = "Computing Student"
+    location = "Malaysia"
+    languages = ["Python", "JavaScript", "HTML/CSS"]
+    focus = ["Data Visualisation", "Dashboards", "Clean UI"]
 
     def say_hi(self):
         print("Thanks for stopping by! Let's build something cool.")
-🔭 Currently working on Python games and interactive web apps
-🌱 Learning: Pygame, JavaScript state management, clean OOP
-🤝 Open to collaborations, group projects, and open source
-💬 Ask me about: Python, game dev, UI design
-🛠️ Tech Stack
+~~~
+
+## 📊 How I Like to Work With Data
+
+~~~mermaid
+flowchart LR
+    A[❓ Ask a question] --> B[📥 Collect data]
+    B --> C[🧹 Clean it]
+    C --> D[🔍 Explore it]
+    D --> E[📈 Visualise it]
+    E --> F[💡 Tell the story]
+~~~
+
+## 🛠️ Tech Stack
+
 <div align="center">
 
-Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
-🚀 Featured Projects
-Project	Description	Tech
-🐍 Slither Game	Slither.io-style game with AI snakes, difficulty levels, hazards, and death-zone borders	Python Pygame
-💸 Student Finance App	Glassmorphism finance tracker with an animated mascot and dynamic state management	HTML CSS JavaScript
-⭐ Project Name	One line about what it does	Tech
-📊 GitHub Stats
-<div align="center"> <img height="180" src="https://github-readme-stats.vercel.app/api?username=sharwinrajan13&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" /> <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharwinrajan13&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" /> <br/> <img src="https://streak-stats.demolab.com?user=sharwinrajan13&theme=tokyonight&hide_border=true&background=0d1117" /> </div>
-🐍 Contribution Snake
-<div align="center"> <img src="https://raw.githubusercontent.com/sharwinrajan13/sharwinrajan13/output/github-contribution-grid-snake-dark.svg" alt="snake animation" /> </div>
 
-Optional: needs the snk GitHub Action set up. Delete this section if you skip it.
+**🌱 Learning next:** pandas, Matplotlib, Plotly
 
-📫 Let's Connect
+## 🚀 Featured Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| 💸 **Student Finance App** | Finance tracker with a glassmorphism look, animated mascot and live-updating state | HTML, CSS, JavaScript |
+| 🐍 **Slither Game** | Slither.io-style game with AI snakes, difficulty levels and hazards | Python, Pygame |
+
+## 📈 GitHub Activity
+
 <div align="center">
 
-LinkedIn Email Portfolio
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=sharwinrajan13&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharwinrajan13&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
-<br/> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" />
+<img src="https://streak-stats.demolab.com?user=sharwinrajan13&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 
-⭐ If you like what you see, drop a star on my repos!
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sharwinrajan13&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=footer" width="100%" alt="" />
 
 </div>
